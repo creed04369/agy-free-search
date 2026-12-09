@@ -2,15 +2,15 @@
 name: save-and-deploy
 description: >-
   Project-local workflow for agy-free-search: build UI bundles, run tests,
-  deploy the plugin to Antigravity, and create or restore Git checkpoints
-  ("存档", "发布", "更新插件", "查看存档", "回档"). Activate whenever the user
-  asks to save a checkpoint, ship/deploy changes, or list/restore Git history
-  in this workspace.
+  deploy the plugin to Antigravity, and create, push, or restore Git checkpoints
+  ("存档", "推送", "发布", "更新插件", "查看存档", "回档"). Activate whenever the
+  user asks to save a checkpoint, push to GitHub, ship/deploy changes, or
+  list/restore Git history in this workspace.
 ---
 
 # Save Checkpoint & Deploy Plugin (`agy-free-search`)
 
-Use this workflow when the user triggers `/save-and-deploy` or uses keywords such as **存档 / 打个存档 / 提交 / 发布 / 更新插件 / 查看存档 / 回档**.
+Use this workflow when the user triggers `/save-and-deploy` or uses keywords such as **存档 / 打个存档 / 提交 / 推送 / 发布 / 更新插件 / 查看存档 / 回档**.
 
 ## 1. Build & Verify (Before Saving or Deploying)
 
@@ -44,6 +44,7 @@ Use this workflow when the user triggers `/save-and-deploy` or uses keywords suc
    git commit -m "<concise summary of changes>"
    ```
 4. Report the short commit hash and message back to the user.
+5. If the user also asked to push/sync to GitHub ("推送" / "推到仓库"), run `git push` after committing.
 
 ## 4. List or Restore Checkpoints ("查看存档" / "回档")
 

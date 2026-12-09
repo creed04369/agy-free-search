@@ -5,8 +5,11 @@
   "description": "Free multi-engine web search (43+ engines), smart fallback, multi-search, vertical/platform search, research, web fetch, and an interactive Engine Picker & Settings UI for Antigravity.",
   "logo": "assets/logo.svg",
   "author": {
-    "name": "Antigravity Port (based on DDDMUC/dsh-free-search & creed04369/dsh-go-engine-picker)"
+    "name": "creed04369",
+    "url": "https://github.com/creed04369"
   },
+  "homepage": "https://github.com/creed04369/agy-free-search",
+  "repository": "https://github.com/creed04369/agy-free-search",
   "suggestedPrompts": [
     "Open the search engine picker to switch the active search engine",
     "Open Free Search settings to configure engines, API keys, and fallback order",
