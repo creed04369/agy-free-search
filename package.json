@@ -1,0 +1,24 @@
+{
+  "name": "agy-free-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Antigravity plugin for multi-engine free web search, web fetch, research, and interactive Engine Picker & Settings MCP App UI.",
+  "license": "MIT",
+  "bin": {
+    "agy-free-search-mcp": "./bin/mcp.js"
+  },
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "test": "node tests/run-tests.mjs",
+    "test:live": "node scripts/live-test.mjs",
+    "import:dsh": "node scripts/import-dsh.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "esbuild": "^0.25.0"
+  }
+}
